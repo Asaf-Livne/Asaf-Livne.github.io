@@ -1,0 +1,5 @@
+# Local-preview overrides only (not used by the GitHub Actions deploy).
+# Usage: bundle exec jekyll serve --config _config.yml,_config.local.yml
+# ImageMagick isn't installed on this Mac; CI has it, so responsive images stay on in production.
+imagemagick:
+  enabled: false
