@@ -55,6 +55,27 @@ I'm a PhD candidate in Electrical Engineering at Tel Aviv University, advised by
 
 <style>
   .preview-zoom { cursor: zoom-in; }
+  /* Icon links for papers (arXiv / BibTeX / code / project page), styled like the lab website. */
+  .publications .links { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+  .publications .links a.pub-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    height: 2rem;
+    font-size: 0.95rem;
+    color: var(--global-theme-color);
+    background: color-mix(in srgb, var(--global-theme-color) 12%, transparent);
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 150ms ease, color 150ms ease;
+  }
+  .publications .links a.pub-icon:hover {
+    background: var(--global-theme-color);
+    color: #fff;
+    text-decoration: none;
+  }
   #pz-overlay {
     position: fixed;
     inset: 0;

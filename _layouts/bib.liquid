@@ -228,13 +228,13 @@
         <a href="https://doi.org/{{ entry.doi }}" class="btn btn-sm z-depth-0" role="button">DOI</a>
       {% endif %}
       {% if entry.arxiv %}
-        <a href="http://arxiv.org/abs/{{ entry.arxiv }}" class="btn btn-sm z-depth-0" role="button">arXiv</a>
+        <a href="https://arxiv.org/abs/{{ entry.arxiv }}" class="pub-icon" title="arXiv" aria-label="arXiv"><i class="ai ai-arxiv"></i></a>
       {% endif %}
       {% if entry.hal %}
         <a href="https://hal.science/{{ entry.hal }}" class="btn btn-sm z-depth-0" role="button">HAL</a>
       {% endif %}
       {% if entry.bibtex_show %}
-        <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
+        <a class="bibtex pub-icon" role="button" title="BibTeX" aria-label="BibTeX"><i class="fa-solid fa-quote-right"></i></a>
       {% endif %}
       {% if entry.html %}
         {% if entry.html contains '://' %}
@@ -266,7 +266,7 @@
         <a href="{{ entry.blog }}" class="btn btn-sm z-depth-0" role="button">Blog</a>
       {% endif %}
       {% if entry.code %}
-        <a href="{{ entry.code }}" class="btn btn-sm z-depth-0" role="button">Code</a>
+        <a href="{{ entry.code }}" class="pub-icon" title="Code" aria-label="Code"><i class="fa-brands fa-github"></i></a>
       {% endif %}
       {% if entry.poster %}
         {% if entry.poster contains '://' %}
@@ -283,7 +283,7 @@
         {% endif %}
       {% endif %}
       {% if entry.website %}
-        <a href="{{ entry.website }}" class="btn btn-sm z-depth-0" role="button">Website</a>
+        <a href="{{ entry.website }}" class="pub-icon" title="Project page" aria-label="Project page"><i class="fa-solid fa-globe"></i></a>
       {% endif %}
     </div>
     {% if site.enable_publication_badges %}
